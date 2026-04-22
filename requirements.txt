@@ -1,0 +1,28 @@
+# core
+fastapi
+uvicorn
+requests
+
+# parsing
+beautifulsoup4
+
+# LLM / embeddings
+ollama
+openai
+
+# RAG / utils
+numpy
+scikit-learn
+
+# Kafka / Rabbit (по необходимости)
+pika
+kafka-python
+
+# ClickHouse
+clickhouse-connect
+
+# monitoring
+prometheus-client
+elasticsearch
+sentence-transformers
+faiss-cpu
